@@ -42,8 +42,8 @@ Gambar di atas adalah mockup visual. Aplikasi berjalan menggunakan data yang ter
 ### Langkah
 
 ```bash
-git clone https://github.com/sulaksana23/KosManagement.git
-cd KosManagement
+git clone https://github.com/sulaksana23/kos-manager.git
+cd kos-manager
 cp .env.example .env.local
 ```
 
