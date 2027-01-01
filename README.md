@@ -68,3 +68,7 @@ GitHub Actions runs these on every change and tests that workspaces can't see ea
 ## Documentation
 
 In Indonesian: [requirements](docs/PRD.md), [architecture](docs/ARCHITECTURE.md) and [flowcharts](docs/FLOWCHART.md).
+
+## License
+
+[MIT](LICENSE)
